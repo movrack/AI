@@ -21,6 +21,7 @@ glossaire) et les applique. Les instructions sont en anglais ; les rapports sont
 | [`iris`](agents/iris.md) | CSS et cohérence visuelle : motifs dupliqués stylés différemment, jetons de style, collisions de noms de classes, thèmes clair et sombre, contraste ; sur demande, harmonise les styles dans une feuille de style partagée | son rapport ; des styles uniquement en mode « harmonise » | « lance Iris » |
 | [`c3po`](agents/c3po.md) | Vérificateur de traductions : chaque texte existe dans chaque langue (clés, variables, pluriels, fichiers) et signifie la même chose partout (sens, nombres, négations, termes du glossaire) ; sur demande, corrige uniquement les fichiers de traduction | son rapport ; des fichiers de traduction uniquement en mode correction | « lance C-3PO » |
 | [`parker`](agents/parker.md) | Photographe : démarre l'instance de développement avec des données de test stables et photographie chaque écran (petit et grand, clair et sombre) | des captures d'écran et un index | « lance le photographe » |
+| [`maverick`](agents/maverick.md) | Expert UX critique à l'esprit libre : revoit et repense une interface entièrement, puis propose trois prototypes contrastés (HTML statique) avec une recommandation | son rapport et ses prototypes dans `reports/ai/maverick/` | « lance Maverick » |
 
 Tous travaillent **uniquement sur demande**, ne touchent jamais à un environnement réel, ne font jamais de commit ni de
 push, et ne modifient jamais le code de production (`stryker` n'ajoute des tests que lorsqu'on lui demande de tuer des mutants).
@@ -76,7 +77,7 @@ Un script testé est fourni dans la compétence `install-agents`. Trois façons 
    `~/.claude/agents/<name>.md` pour tous vos projets, ou `.claude/agents/<name>.md` dans un seul projet) et
    traduisez vous-même la ligne `tools` avec le tableau ci-dessous.
 
-Les agents pilotés par navigateur (`mamy`, `ally`, `parker`, et `iris` pour les vérifications visuelles) ont besoin du serveur MCP Chrome DevTools.
+Les agents pilotés par navigateur (`mamy`, `ally`, `parker`, `maverick`, et `iris` pour les vérifications visuelles) ont besoin du serveur MCP Chrome DevTools.
 
 ## Script de synchronisation
 

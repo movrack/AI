@@ -21,6 +21,7 @@ glossary) and applies them. The instructions are in English; reports are written
 | [`iris`](agents/iris.md) | CSS and visual consistency: duplicated patterns styled differently, tokens, class-name collisions, light and dark themes, contrast; on request, harmonises styles into a shared stylesheet | its report; styles only in harmonise mode | « run Iris » |
 | [`c3po`](agents/c3po.md) | Translation checker: every string exists in every language (keys, placeholders, plurals, files) and means the same thing everywhere (meaning, numbers, negations, glossary terms); on request, fixes translation files only | its report; translation files only in fix mode | « run C-3PO » |
 | [`parker`](agents/parker.md) | Photographer: starts the dev instance with stable test data and shoots every screen (small and large, light and dark) | screenshots and an index | « run the photographer » |
+| [`maverick`](agents/maverick.md) | Critical UX expert with a free mind: reviews and rethinks an interface completely, then proposes three contrasted prototypes (static HTML) with a recommendation | its report and prototypes in `reports/ai/maverick/` | « run Maverick » |
 
 All of them work **on request only**, never touch a real environment, never commit or push, and never change
 production code (`stryker` adds tests only when asked to kill mutants).
@@ -76,7 +77,7 @@ A tested script is bundled in the `install-agents` skill. Three ways to install:
    `~/.claude/agents/<name>.md` for all your projects, or `.claude/agents/<name>.md` inside one project) and
    translate the `tools` line yourself using the table below.
 
-Browser-driven agents (`mamy`, `ally`, `parker`, and `iris` for the visual checks) need the Chrome DevTools MCP server.
+Browser-driven agents (`mamy`, `ally`, `parker`, `maverick`, and `iris` for the visual checks) need the Chrome DevTools MCP server.
 
 ## Sync script
 
